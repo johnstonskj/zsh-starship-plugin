@@ -32,6 +32,8 @@ starship_plugin_init() {
     typeset -g STARSHIP_CONFIG="$(xdg_config_for starship)/starship.toml"
 
     @completion_generate_local_file_from starship completions zsh
+
+    @zplugins_register_deferred_eval starship '$(starship init zsh)'
 }
 
 starship_plugin_unload() {
