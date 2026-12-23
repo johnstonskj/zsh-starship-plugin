@@ -11,7 +11,7 @@
 # * `STARSHIP_CONFIG`; location of the starship configuration file.
 #
 
-zplugins_declare_plugin_dependencies starship completion
+zplugins_declare_plugin_dependencies starship completion xdg
 
 typeset -gr STARSHIP_PLUGIN_PATH="$(@zplugins_normalize_zero "$0")"
 typeset -g STARSHIP_CONFIG
