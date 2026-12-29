@@ -24,7 +24,7 @@ starship_plugin_init() {
 
     completion_generate_local_file_from starship completions zsh
     
-    zplugins_register_deferred_eval starship '$(starship init zsh)'
+    zplugins_register_deferred_self starship init zsh
 }
 
 starship_plugin_unload() {
